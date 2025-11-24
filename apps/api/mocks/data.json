@@ -1,0 +1,914 @@
+{
+  "data": [
+    {
+      "brand": "Aster",
+      "category": "Laptops",
+      "colors": [
+        "Silver",
+        "Space Gray"
+      ],
+      "createdAt": "2025-08-12T09:15:23Z",
+      "currency": "USD",
+      "description": "Sleek 14-inch ultrabook with 11th-gen performance, fast SSD, and all-day battery life.",
+      "dimensions": {
+        "depth": 21,
+        "height": 1.5,
+        "unit": "cm",
+        "width": 31
+      },
+      "id": 1001,
+      "images": [
+        {
+          "alt": "Aster Ultrabook 14 inch front view",
+          "url": "https://cdn.example.com/products/1001/main.jpg"
+        },
+        {
+          "alt": "Aster Ultrabook slim side profile",
+          "url": "https://cdn.example.com/products/1001/side.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 37,
+      "name": "Aster Ultrabook 14\"",
+      "price": 1099.99,
+      "rating": 4.6,
+      "reviewsCount": 284,
+      "sku": "AST-UB14-2025",
+      "tags": [
+        "ultrabook",
+        "lightweight",
+        "ssd",
+        "backlit-keyboard"
+      ],
+      "updatedAt": "2025-10-30T12:04:11Z",
+      "weight": {
+        "unit": "kg",
+        "value": 1.2
+      }
+    },
+    {
+      "brand": "Nimble",
+      "category": "Headphones",
+      "colors": [
+        "Black",
+        "Blue",
+        "White"
+      ],
+      "createdAt": "2025-07-02T14:42:10Z",
+      "currency": "USD",
+      "description": "Premium wireless over-ear headphones with adaptive noise canceling and 30-hour battery.",
+      "dimensions": {
+        "depth": 8,
+        "height": 20,
+        "unit": "cm",
+        "width": 18
+      },
+      "id": 1002,
+      "images": [
+        {
+          "alt": "Nimble ANC headphones black",
+          "url": "https://cdn.example.com/products/1002/main.jpg"
+        },
+        {
+          "alt": "Nimble headphones with carrying case",
+          "url": "https://cdn.example.com/products/1002/case.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 120,
+      "name": "Nimble Noise-Canceling Headphones",
+      "price": 249.95,
+      "rating": 4.4,
+      "reviewsCount": 1687,
+      "sku": "NIM-HDP-ANC900",
+      "tags": [
+        "wireless",
+        "bluetooth",
+        "anc",
+        "over-ear"
+      ],
+      "updatedAt": "2025-10-28T08:33:54Z",
+      "weight": {
+        "unit": "kg",
+        "value": 0.28
+      }
+    },
+    {
+      "brand": "Orion",
+      "category": "Smartphones",
+      "colors": [
+        "Black",
+        "Emerald"
+      ],
+      "createdAt": "2025-05-18T11:05:40Z",
+      "currency": "USD",
+      "description": "Flagship smartphone with bright OLED display, triple-camera system, and fast 5G connectivity.",
+      "dimensions": {
+        "depth": 0.78,
+        "height": 15.1,
+        "unit": "cm",
+        "width": 7.4
+      },
+      "id": 1003,
+      "images": [
+        {
+          "alt": "Orion Pro 5G smartphone black",
+          "url": "https://cdn.example.com/products/1003/main.jpg"
+        },
+        {
+          "alt": "Orion Pro triple camera close-up",
+          "url": "https://cdn.example.com/products/1003/camera.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 58,
+      "name": "Orion Pro 5G Smartphone",
+      "price": 799,
+      "rating": 4.5,
+      "reviewsCount": 512,
+      "sku": "ORI-PRO5G-128BLK",
+      "tags": [
+        "5g",
+        "oled",
+        "128gb",
+        "dual-sim"
+      ],
+      "updatedAt": "2025-10-25T10:22:09Z",
+      "weight": {
+        "unit": "kg",
+        "value": 0.176
+      }
+    },
+    {
+      "brand": "Vertex",
+      "category": "Home Appliances",
+      "colors": [
+        "White"
+      ],
+      "createdAt": "2025-06-22T08:12:05Z",
+      "currency": "USD",
+      "description": "Smart air purifier with true HEPA filter, real-time air quality monitor, and app control.",
+      "dimensions": {
+        "depth": 26,
+        "height": 50,
+        "unit": "cm",
+        "width": 26
+      },
+      "id": 1004,
+      "images": [
+        {
+          "alt": "Vertex air purifier in living room",
+          "url": "https://cdn.example.com/products/1004/main.jpg"
+        },
+        {
+          "alt": "HEPA filter replacement",
+          "url": "https://cdn.example.com/products/1004/filter.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 73,
+      "name": "Vertex Smart Air Purifier",
+      "price": 189.99,
+      "rating": 4.2,
+      "reviewsCount": 233,
+      "sku": "VTX-AIRP-600",
+      "tags": [
+        "hepa",
+        "smart-home",
+        "air-quality"
+      ],
+      "updatedAt": "2025-10-21T16:47:33Z",
+      "weight": {
+        "unit": "kg",
+        "value": 4.1
+      }
+    },
+    {
+      "brand": "Lumina",
+      "category": "Watches",
+      "colors": [
+        "Silver",
+        "Black"
+      ],
+      "createdAt": "2025-03-30T10:20:30Z",
+      "currency": "USD",
+      "description": "Stylish smartwatch with GPS, advanced fitness tracking, and stainless steel band.",
+      "dimensions": {
+        "depth": 1.1,
+        "height": 4.2,
+        "unit": "cm",
+        "width": 4.2
+      },
+      "id": 1005,
+      "images": [
+        {
+          "alt": "Lumina smartwatch with steel band",
+          "url": "https://cdn.example.com/products/1005/main.jpg"
+        },
+        {
+          "alt": "Heart rate and fitness tracking screen",
+          "url": "https://cdn.example.com/products/1005/fitness.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 205,
+      "name": "Lumina Steel Smartwatch",
+      "price": 329.5,
+      "rating": 4.1,
+      "reviewsCount": 991,
+      "sku": "LUM-SW-STL42",
+      "tags": [
+        "smartwatch",
+        "gps",
+        "water-resistant"
+      ],
+      "updatedAt": "2025-10-18T09:01:27Z",
+      "weight": {
+        "unit": "kg",
+        "value": 0.078
+      }
+    },
+    {
+      "brand": "Granite",
+      "category": "Cameras",
+      "colors": [
+        "Black"
+      ],
+      "createdAt": "2025-01-12T07:55:12Z",
+      "currency": "USD",
+      "description": "Professional DSLR with 4K video, advanced autofocus, and rugged weather sealing.",
+      "dimensions": {
+        "depth": 7.6,
+        "height": 11.5,
+        "unit": "cm",
+        "width": 14.5
+      },
+      "id": 1006,
+      "images": [
+        {
+          "alt": "Granite DSLR camera body",
+          "url": "https://cdn.example.com/products/1006/main.jpg"
+        },
+        {
+          "alt": "Granite DSLR with 24-70mm lens",
+          "url": "https://cdn.example.com/products/1006/lens.jpg"
+        }
+      ],
+      "inStock": false,
+      "inventory": 0,
+      "name": "Granite DSLR Mark IV",
+      "price": 1499,
+      "rating": 4.7,
+      "reviewsCount": 341,
+      "sku": "GRT-DSLR-MK4",
+      "tags": [
+        "dslr",
+        "4k",
+        "interchangeable-lens"
+      ],
+      "updatedAt": "2025-10-10T13:12:44Z",
+      "weight": {
+        "unit": "kg",
+        "value": 0.82
+      }
+    },
+    {
+      "brand": "Pulse",
+      "category": "Gaming",
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "createdAt": "2025-02-08T18:44:19Z",
+      "currency": "USD",
+      "description": "Tenkeyless mechanical keyboard with per-key RGB lighting and hot-swappable switches.",
+      "dimensions": {
+        "depth": 13,
+        "height": 3.8,
+        "unit": "cm",
+        "width": 36
+      },
+      "id": 1007,
+      "images": [
+        {
+          "alt": "Pulse TKL mechanical keyboard RGB",
+          "url": "https://cdn.example.com/products/1007/main.jpg"
+        },
+        {
+          "alt": "Hot-swappable mechanical switches",
+          "url": "https://cdn.example.com/products/1007/switches.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 412,
+      "name": "Pulse Mechanical Gaming Keyboard",
+      "price": 99.99,
+      "rating": 4.3,
+      "reviewsCount": 2104,
+      "sku": "PLS-GKBK-87RGB",
+      "tags": [
+        "mechanical",
+        "rgb",
+        "tkl",
+        "hot-swappable"
+      ],
+      "updatedAt": "2025-10-26T19:32:51Z",
+      "weight": {
+        "unit": "kg",
+        "value": 0.94
+      }
+    },
+    {
+      "brand": "Nordic",
+      "category": "Furniture",
+      "colors": [
+        "Gray",
+        "Black"
+      ],
+      "createdAt": "2025-04-15T13:31:52Z",
+      "currency": "USD",
+      "description": "Ergonomic office chair with adjustable lumbar support, breathable mesh, and tilt control.",
+      "dimensions": {
+        "depth": 65,
+        "height": 118,
+        "unit": "cm",
+        "width": 68
+      },
+      "id": 1008,
+      "images": [
+        {
+          "alt": "Nordic ergonomic office chair gray",
+          "url": "https://cdn.example.com/products/1008/main.jpg"
+        },
+        {
+          "alt": "Breathable mesh back detail",
+          "url": "https://cdn.example.com/products/1008/mesh.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 88,
+      "name": "Nordic Ergonomic Office Chair",
+      "price": 279,
+      "rating": 4.2,
+      "reviewsCount": 759,
+      "sku": "NRD-CHR-ERGO",
+      "tags": [
+        "ergonomic",
+        "lumbar-support",
+        "adjustable"
+      ],
+      "updatedAt": "2025-10-29T07:20:18Z",
+      "weight": {
+        "unit": "kg",
+        "value": 12.6
+      }
+    },
+    {
+      "brand": "Everest",
+      "category": "Kitchen",
+      "colors": [
+        "Steel/Black"
+      ],
+      "createdAt": "2025-06-05T06:22:03Z",
+      "currency": "USD",
+      "description": "Balanced 8-inch chef knife made from high-carbon stainless steel with ergonomic handle.",
+      "dimensions": {
+        "depth": 33,
+        "height": 0.25,
+        "unit": "cm",
+        "width": 3.8
+      },
+      "id": 1009,
+      "images": [
+        {
+          "alt": "Everest 8 inch chef knife",
+          "url": "https://cdn.example.com/products/1009/main.jpg"
+        },
+        {
+          "alt": "High-carbon steel blade close-up",
+          "url": "https://cdn.example.com/products/1009/blade.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 330,
+      "name": "Everest Chef Knife 8\"",
+      "price": 59.5,
+      "rating": 4.8,
+      "reviewsCount": 1245,
+      "sku": "EVR-KIT-8IN",
+      "tags": [
+        "knife",
+        "chef",
+        "high-carbon"
+      ],
+      "updatedAt": "2025-10-23T05:01:37Z",
+      "weight": {
+        "unit": "kg",
+        "value": 0.21
+      }
+    },
+    {
+      "brand": "Sierra",
+      "category": "Outdoor",
+      "colors": [
+        "Olive",
+        "Orange"
+      ],
+      "createdAt": "2025-07-20T17:18:29Z",
+      "currency": "USD",
+      "description": "Portable solar-powered lantern with USB charging and adjustable brightness.",
+      "dimensions": {
+        "depth": 10,
+        "height": 18,
+        "unit": "cm",
+        "width": 10
+      },
+      "id": 1010,
+      "images": [
+        {
+          "alt": "Sierra solar lantern on campsite",
+          "url": "https://cdn.example.com/products/1010/main.jpg"
+        },
+        {
+          "alt": "Solar panel charging top",
+          "url": "https://cdn.example.com/products/1010/charging.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 590,
+      "name": "Sierra Solar Lantern",
+      "price": 34.99,
+      "rating": 4,
+      "reviewsCount": 199,
+      "sku": "SIR-OUT-SLRL",
+      "tags": [
+        "solar",
+        "camping",
+        "lantern",
+        "usb-charge"
+      ],
+      "updatedAt": "2025-10-20T21:05:42Z",
+      "weight": {
+        "unit": "kg",
+        "value": 0.36
+      }
+    },
+    {
+      "brand": "Zephyr",
+      "category": "Fitness",
+      "colors": [
+        "Teal",
+        "Black"
+      ],
+      "createdAt": "2025-08-01T12:14:02Z",
+      "currency": "USD",
+      "description": "Bluetooth-enabled jump rope that tracks counts, calories, and workout intervals.",
+      "dimensions": {
+        "depth": 300,
+        "height": 3.5,
+        "unit": "cm",
+        "width": 3.5
+      },
+      "id": 1011,
+      "images": [
+        {
+          "alt": "Zephyr smart jump rope with app",
+          "url": "https://cdn.example.com/products/1011/main.jpg"
+        },
+        {
+          "alt": "Ergonomic handles close-up",
+          "url": "https://cdn.example.com/products/1011/handles.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 760,
+      "name": "Zephyr Smart Jump Rope",
+      "price": 24,
+      "rating": 4.1,
+      "reviewsCount": 312,
+      "sku": "ZPH-FIT-JMPR",
+      "tags": [
+        "fitness",
+        "bluetooth",
+        "cardio"
+      ],
+      "updatedAt": "2025-10-31T15:11:59Z",
+      "weight": {
+        "unit": "kg",
+        "value": 0.24
+      }
+    },
+    {
+      "brand": "Nimbus",
+      "category": "Audio",
+      "colors": [
+        "Black"
+      ],
+      "createdAt": "2025-05-01T10:10:10Z",
+      "currency": "USD",
+      "description": "Compact 2.1-channel soundbar with wireless subwoofer and HDMI ARC for easy setup.",
+      "dimensions": {
+        "depth": 9,
+        "height": 5.6,
+        "unit": "cm",
+        "width": 90
+      },
+      "id": 1012,
+      "images": [
+        {
+          "alt": "Nimbus 2.1 soundbar with subwoofer",
+          "url": "https://cdn.example.com/products/1012/main.jpg"
+        },
+        {
+          "alt": "Soundbar rear ports and connections",
+          "url": "https://cdn.example.com/products/1012/ports.jpg"
+        }
+      ],
+      "inStock": false,
+      "inventory": 0,
+      "name": "Nimbus Bluetooth Soundbar 2.1",
+      "price": 179.99,
+      "rating": 4.3,
+      "reviewsCount": 648,
+      "sku": "NMB-SNDB-21",
+      "tags": [
+        "soundbar",
+        "bluetooth",
+        "subwoofer",
+        "hdmi-arc"
+      ],
+      "updatedAt": "2025-10-17T09:22:45Z",
+      "weight": {
+        "unit": "kg",
+        "value": 3.4
+      }
+    },
+    {
+      "brand": "Catalyst",
+      "category": "Monitors",
+      "colors": [
+        "Black"
+      ],
+      "createdAt": "2025-02-20T09:41:55Z",
+      "currency": "USD",
+      "description": "27-inch QHD IPS monitor with thin bezels, ergonomic stand, and low blue light mode.",
+      "dimensions": {
+        "depth": 19,
+        "height": 45,
+        "unit": "cm",
+        "width": 61.4
+      },
+      "id": 1013,
+      "images": [
+        {
+          "alt": "Catalyst 27 inch QHD monitor",
+          "url": "https://cdn.example.com/products/1013/main.jpg"
+        },
+        {
+          "alt": "Height adjustable monitor stand",
+          "url": "https://cdn.example.com/products/1013/stand.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 144,
+      "name": "Catalyst 27\" QHD Monitor",
+      "price": 299,
+      "rating": 4.5,
+      "reviewsCount": 987,
+      "sku": "CAT-MON-27Q",
+      "tags": [
+        "qhd",
+        "75hz",
+        "ips",
+        "low-blue-light"
+      ],
+      "updatedAt": "2025-10-27T11:14:33Z",
+      "weight": {
+        "unit": "kg",
+        "value": 5.2
+      }
+    },
+    {
+      "brand": "Quantum",
+      "category": "Networking",
+      "colors": [
+        "Black"
+      ],
+      "createdAt": "2025-03-11T15:25:44Z",
+      "currency": "USD",
+      "description": "High-performance Wi‑Fi 6 router with 8-stream throughput, OFDMA, and mesh capability.",
+      "dimensions": {
+        "depth": 20,
+        "height": 5,
+        "unit": "cm",
+        "width": 26
+      },
+      "id": 1014,
+      "images": [
+        {
+          "alt": "Quantum AX6000 Wi-Fi 6 router",
+          "url": "https://cdn.example.com/products/1014/main.jpg"
+        },
+        {
+          "alt": "Router back with Ethernet ports",
+          "url": "https://cdn.example.com/products/1014/ports.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 196,
+      "name": "Quantum AX6000 Wi‑Fi 6 Router",
+      "price": 229.99,
+      "rating": 4.2,
+      "reviewsCount": 423,
+      "sku": "QTM-RT-AX6000",
+      "tags": [
+        "wifi6",
+        "mesh-ready",
+        "router"
+      ],
+      "updatedAt": "2025-10-24T18:45:10Z",
+      "weight": {
+        "unit": "kg",
+        "value": 0.98
+      }
+    },
+    {
+      "brand": "Terra",
+      "category": "Accessories",
+      "colors": [
+        "Space Gray"
+      ],
+      "createdAt": "2025-09-05T07:07:07Z",
+      "currency": "USD",
+      "description": "8-in-1 USB‑C hub with 4K HDMI, PD 100W, SD/TF card slots, Ethernet, and USB 3.0 ports.",
+      "dimensions": {
+        "depth": 4.5,
+        "height": 1.4,
+        "unit": "cm",
+        "width": 11
+      },
+      "id": 1015,
+      "images": [
+        {
+          "alt": "Terra USB-C 8-in-1 hub",
+          "url": "https://cdn.example.com/products/1015/main.jpg"
+        },
+        {
+          "alt": "Ports close-up HDMI USB SD",
+          "url": "https://cdn.example.com/products/1015/ports.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 845,
+      "name": "Terra USB‑C Hub 8‑in‑1",
+      "price": 64.99,
+      "rating": 4,
+      "reviewsCount": 612,
+      "sku": "TRA-HUB-USBC8",
+      "tags": [
+        "usb-c",
+        "hub",
+        "4k-hdmi",
+        "power-delivery"
+      ],
+      "updatedAt": "2025-10-22T06:33:21Z",
+      "weight": {
+        "unit": "kg",
+        "value": 0.09
+      }
+    },
+    {
+      "brand": "Pioneer",
+      "category": "Toys",
+      "colors": [
+        "Multi-color"
+      ],
+      "createdAt": "2025-08-18T16:10:36Z",
+      "currency": "USD",
+      "description": "Build-and-code robotics kit with programmable sensors and modular components.",
+      "dimensions": {
+        "depth": 24,
+        "height": 12,
+        "unit": "cm",
+        "width": 32
+      },
+      "id": 1016,
+      "images": [
+        {
+          "alt": "Pioneer STEM robotics kit assembled",
+          "url": "https://cdn.example.com/products/1016/main.jpg"
+        },
+        {
+          "alt": "Robotics kit parts and sensors",
+          "url": "https://cdn.example.com/products/1016/parts.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 64,
+      "name": "Pioneer STEM Robotics Kit",
+      "price": 129,
+      "rating": 4.6,
+      "reviewsCount": 274,
+      "sku": "PNR-TOY-ROBO",
+      "tags": [
+        "stem",
+        "robotics",
+        "coding",
+        "kids"
+      ],
+      "updatedAt": "2025-10-19T20:02:08Z",
+      "weight": {
+        "unit": "kg",
+        "value": 1.35
+      }
+    },
+    {
+      "brand": "Harbor",
+      "category": "Books",
+      "colors": [
+        "Navy",
+        "Burgundy",
+        "Forest"
+      ],
+      "createdAt": "2025-07-28T09:00:00Z",
+      "currency": "USD",
+      "description": "A5 dotted hardcover notebook with 180 pages of 100gsm paper and lay-flat binding.",
+      "dimensions": {
+        "depth": 1.6,
+        "height": 21,
+        "unit": "cm",
+        "width": 14.8
+      },
+      "id": 1017,
+      "images": [
+        {
+          "alt": "Harbor A5 dotted notebook",
+          "url": "https://cdn.example.com/products/1017/main.jpg"
+        },
+        {
+          "alt": "Thick ivory paper pages",
+          "url": "https://cdn.example.com/products/1017/pages.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 1030,
+      "name": "Harbor Hardcover Notebook A5",
+      "price": 14.5,
+      "rating": 4.3,
+      "reviewsCount": 188,
+      "sku": "HBR-BOK-A5DOT",
+      "tags": [
+        "stationery",
+        "notebook",
+        "a5",
+        "dotted"
+      ],
+      "updatedAt": "2025-10-16T09:00:00Z",
+      "weight": {
+        "unit": "kg",
+        "value": 0.34
+      }
+    },
+    {
+      "brand": "Solace",
+      "category": "Beauty",
+      "colors": [
+        "Amber"
+      ],
+      "createdAt": "2025-06-10T12:12:12Z",
+      "currency": "USD",
+      "description": "Brightening facial serum with stabilized vitamin C and hyaluronic acid for daily use.",
+      "dimensions": {
+        "depth": 3.5,
+        "height": 10,
+        "unit": "cm",
+        "width": 3.5
+      },
+      "id": 1018,
+      "images": [
+        {
+          "alt": "Solace Vitamin C facial serum bottle",
+          "url": "https://cdn.example.com/products/1018/main.jpg"
+        },
+        {
+          "alt": "Serum dropper close-up",
+          "url": "https://cdn.example.com/products/1018/dropper.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 410,
+      "name": "Solace Vitamin C Serum 30ml",
+      "price": 21.99,
+      "rating": 4.1,
+      "reviewsCount": 902,
+      "sku": "SLC-BEA-VC30",
+      "tags": [
+        "skincare",
+        "vitamin-c",
+        "serum",
+        "antioxidant"
+      ],
+      "updatedAt": "2025-10-14T12:12:12Z",
+      "weight": {
+        "unit": "kg",
+        "value": 0.09
+      }
+    },
+    {
+      "brand": "Petra",
+      "category": "Pet Supplies",
+      "colors": [
+        "Charcoal",
+        "Taupe"
+      ],
+      "createdAt": "2025-05-26T20:33:20Z",
+      "currency": "USD",
+      "description": "Medium orthopedic dog bed with memory foam and removable washable cover.",
+      "dimensions": {
+        "depth": 60,
+        "height": 12,
+        "unit": "cm",
+        "width": 80
+      },
+      "id": 1019,
+      "images": [
+        {
+          "alt": "Petra orthopedic dog bed medium",
+          "url": "https://cdn.example.com/products/1019/main.jpg"
+        },
+        {
+          "alt": "Memory foam layer close-up",
+          "url": "https://cdn.example.com/products/1019/foam.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 142,
+      "name": "Petra Orthopedic Dog Bed M",
+      "price": 69,
+      "rating": 4.5,
+      "reviewsCount": 531,
+      "sku": "PTR-PET-BEDM",
+      "tags": [
+        "dog-bed",
+        "memory-foam",
+        "washable-cover"
+      ],
+      "updatedAt": "2025-10-12T08:48:07Z",
+      "weight": {
+        "unit": "kg",
+        "value": 2.8
+      }
+    },
+    {
+      "brand": "Forge",
+      "category": "Tools",
+      "colors": [
+        "Yellow/Black"
+      ],
+      "createdAt": "2025-04-02T22:10:45Z",
+      "currency": "USD",
+      "description": "Compact 12V cordless drill with two batteries, fast charger, and 23-piece accessory kit.",
+      "dimensions": {
+        "depth": 21,
+        "height": 20,
+        "unit": "cm",
+        "width": 7
+      },
+      "id": 1020,
+      "images": [
+        {
+          "alt": "Forge 12V cordless drill with case",
+          "url": "https://cdn.example.com/products/1020/main.jpg"
+        },
+        {
+          "alt": "Drill bits and charger included",
+          "url": "https://cdn.example.com/products/1020/bits.jpg"
+        }
+      ],
+      "inStock": true,
+      "inventory": 221,
+      "name": "Forge 12V Cordless Drill Kit",
+      "price": 89.99,
+      "rating": 4.2,
+      "reviewsCount": 764,
+      "sku": "FRG-TLS-DRL12",
+      "tags": [
+        "cordless",
+        "drill",
+        "tool-kit",
+        "12v"
+      ],
+      "updatedAt": "2025-10-11T11:54:03Z",
+      "weight": {
+        "unit": "kg",
+        "value": 1.1
+      }
+    }
+  ],
+  "meta": {
+    "has_next_more": true,
+    "has_previous": false,
+    "limit": 20,
+    "page": 1
+  }
+}

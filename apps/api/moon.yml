@@ -1,0 +1,16 @@
+$schema: "https://moonrepo.dev/schemas/project.json"
+
+type: "application"
+language: "go"
+
+tasks:
+  dev:
+    command: "go run ."
+    local: true
+    options:
+      runInCI: false
+
+  build:
+    command: "go build -o ./bin/server ."
+    outputs:
+      - "bin/server"

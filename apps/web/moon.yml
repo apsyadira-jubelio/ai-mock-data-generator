@@ -1,0 +1,21 @@
+$schema: "https://moonrepo.dev/schemas/project.json"
+
+type: "application"
+language: "typescript"
+platform: "node"
+
+tasks:
+  dev:
+    command: "vite"
+    local: true
+    options:
+      runInCI: false
+
+  build:
+    command: "vite build"
+    outputs:
+      - "dist"
+
+  preview:
+    command: "vite preview"
+    local: true

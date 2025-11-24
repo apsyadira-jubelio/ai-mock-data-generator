@@ -1,0 +1,25 @@
+# Environment variables
+.env
+.env.local
+
+# Binaries
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+
+# Go workspace file
+go.work
+
+# Go
+*.mod.sum
+vendor/
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,10 @@
+$schema: "https://moonrepo.dev/schemas/toolchain.json"
+
+# Node.js configuration
+node:
+  version: "20.11.0"
+  packageManager: "pnpm"
+  pnpm:
+    version: "8.15.0"
+  # Sync dependencies from the root package.json
+  syncProjectWorkspaceDependencies: true
