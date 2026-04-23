@@ -2,7 +2,6 @@ package main
 
 import (
 	"encoding/json"
-	"io/fs"
 	"log"
 	"os"
 	"path/filepath"
@@ -12,101 +11,46 @@ import (
 	"github.com/gofiber/fiber/v2"
 )
 
-// setupDynamicMockRoutes creates routes for all mock files with their configurations
+// setupDynamicMockRoutes creates a catch-all route for all mock files
 func setupDynamicMockRoutes(app *fiber.App, mocksDir string) error {
-	log.Printf("[Dynamic Routes] Scanning for mock endpoints in: %s", mocksDir)
+	log.Printf("[Dynamic Routes] Setting up dynamic catch-all route for mocks in: %s", mocksDir)
 
-	routeCount := 0
-
-	// Walk through mocks directory
-	err := filepath.WalkDir(mocksDir, func(path string, d fs.DirEntry, err error) error {
-		if err != nil {
-			return err
+	// Use a catch-all route to handle all requests starting with /mocks/
+	// This allows new mocks to be accessible immediately without server restart.
+	app.All("/mocks/*", func(c *fiber.Ctx) error {
+		path := c.Params("*")
+		if path == "" {
+			return fiber.NewError(fiber.StatusNotFound, "Mock path not specified")
 		}
 
-		// Skip directories and non-JSON files
-		if d.IsDir() {
-			return nil
+		// Try to find the mock file
+		// We support both /mocks/app/module/data and /mocks/app/module/data.json
+		dataPath := filepath.Join(mocksDir, path)
+		if !strings.HasSuffix(dataPath, ".json") {
+			dataPath += ".json"
 		}
 
-		// Skip config files
-		if strings.HasSuffix(d.Name(), ".config.json") {
-			return nil
-		}
-
-		// Only process .json data files
-		if !strings.HasSuffix(d.Name(), ".json") {
-			return nil
+		// Check if file exists
+		if _, err := os.Stat(dataPath); os.IsNotExist(err) {
+			log.Printf("[Dynamic Routes] Mock not found: %s", dataPath)
+			return fiber.NewError(fiber.StatusNotFound, "Mock not found")
 		}
 
 		// Load configuration
-		config, err := LoadMockConfig(GetConfigPath(path))
+		config, err := LoadMockConfig(GetConfigPath(dataPath))
 		if err != nil {
-			log.Printf("[Dynamic Routes] Warning: Failed to load config for %s: %v", path, err)
+			log.Printf("[Dynamic Routes] Warning: Failed to load config for %s: %v", dataPath, err)
 			config = DefaultMockConfig()
 		}
 
-		// Get relative path from mocks directory
-		relPath, err := filepath.Rel(mocksDir, path)
-		if err != nil {
-			log.Printf("[Dynamic Routes] Warning: Failed to get relative path for %s: %v", path, err)
-			return nil
+		// Validate HTTP method
+		// Allow OPTIONS for CORS preflight
+		if c.Method() != "OPTIONS" && strings.ToUpper(c.Method()) != strings.ToUpper(config.Method) {
+			log.Printf("[Dynamic Routes] Method not allowed: %s (expected %s) for %s", c.Method(), config.Method, path)
+			return fiber.NewError(fiber.StatusMethodNotAllowed, "Method not allowed")
 		}
 
-		// Build URL path without .json extension for cleaner URLs
-		urlPath := "/mocks/" + filepath.ToSlash(relPath)
-		urlPathWithoutExt := strings.TrimSuffix(urlPath, ".json")
-
-		// Register route based on HTTP method (without .json extension)
-		switch strings.ToUpper(config.Method) {
-		case "GET":
-			app.Get(urlPathWithoutExt, createMockHandler(path, config))
-			// Also support with .json extension for backward compatibility
-			app.Get(urlPath, createMockHandler(path, config))
-		case "POST":
-			app.Post(urlPathWithoutExt, createMockHandler(path, config))
-			app.Post(urlPath, createMockHandler(path, config))
-		case "PUT":
-			app.Put(urlPathWithoutExt, createMockHandler(path, config))
-			app.Put(urlPath, createMockHandler(path, config))
-		case "PATCH":
-			app.Patch(urlPathWithoutExt, createMockHandler(path, config))
-			app.Patch(urlPath, createMockHandler(path, config))
-		case "DELETE":
-			app.Delete(urlPathWithoutExt, createMockHandler(path, config))
-			app.Delete(urlPath, createMockHandler(path, config))
-		case "OPTIONS":
-			app.Options(urlPathWithoutExt, createMockHandler(path, config))
-			app.Options(urlPath, createMockHandler(path, config))
-		case "HEAD":
-			app.Head(urlPathWithoutExt, createMockHandler(path, config))
-			app.Head(urlPath, createMockHandler(path, config))
-		default:
-			// Default to GET if method is invalid
-			log.Printf("[Dynamic Routes] Warning: Invalid method '%s' for %s, defaulting to GET", config.Method, urlPathWithoutExt)
-			app.Get(urlPathWithoutExt, createMockHandler(path, config))
-			app.Get(urlPath, createMockHandler(path, config))
-		}
-
-		routeCount++
-		log.Printf("[Dynamic Routes] Registered: %s %s (Status: %d, Delay: %dms)",
-			config.Method, urlPathWithoutExt, config.StatusCode, config.DelayMs)
-
-		return nil
-	})
-
-	if err != nil {
-		return err
-	}
-
-	log.Printf("[Dynamic Routes] Successfully registered %d mock endpoints", routeCount)
-	return nil
-}
-
-// createMockHandler creates a handler function for a mock endpoint
-func createMockHandler(dataPath string, config MockConfig) fiber.Handler {
-	return func(c *fiber.Ctx) error {
-		// Apply delay if configured
+		// Apply configured delay
 		if config.DelayMs > 0 {
 			time.Sleep(time.Duration(config.DelayMs) * time.Millisecond)
 		}
@@ -137,16 +81,14 @@ func createMockHandler(dataPath string, config MockConfig) fiber.Handler {
 
 		// Return with configured status code
 		return c.Status(config.StatusCode).JSON(jsonData)
-	}
+	})
+
+	log.Printf("[Dynamic Routes] Dynamic catch-all route registered")
+	return nil
 }
 
-// reloadDynamicRoutes reloads all dynamic mock routes
-// Note: This is a simplified approach. In production, you might want to
-// use a more sophisticated routing mechanism that can update without restart
+// reloadDynamicRoutes is now a no-op as routing is dynamic
 func reloadDynamicRoutes(app *fiber.App, mocksDir string) error {
-	log.Printf("[Dynamic Routes] Reloading mock endpoints...")
-	// In Fiber v2, we can't easily remove routes, so this would typically
-	// require a server restart. For now, we'll just log a warning.
-	log.Printf("[Dynamic Routes] Note: Dynamic route reloading requires server restart")
-	return setupDynamicMockRoutes(app, mocksDir)
+	log.Printf("[Dynamic Routes] Routing is already dynamic, no reload needed")
+	return nil
 }

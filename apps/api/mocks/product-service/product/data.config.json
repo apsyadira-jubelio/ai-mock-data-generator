@@ -1,0 +1,9 @@
+{
+  "method": "GET",
+  "status_code": 200,
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "delay_ms": 0,
+  "description": ""
+}

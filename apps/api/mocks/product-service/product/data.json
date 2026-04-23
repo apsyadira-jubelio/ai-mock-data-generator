@@ -1,0 +1,162 @@
+[
+  {
+    "category": "Electronics",
+    "description": "Ergonomic wireless mouse with customizable buttons.",
+    "id": 1,
+    "imageUrl": "https://example.com/images/wireless-mouse.jpg",
+    "name": "Wireless Mouse",
+    "price": 25.99
+  },
+  {
+    "category": "Electronics",
+    "description": "Noise-cancelling over-ear headphones with long battery life.",
+    "id": 2,
+    "imageUrl": "https://example.com/images/bluetooth-headphones.jpg",
+    "name": "Bluetooth Headphones",
+    "price": 79.99
+  },
+  {
+    "category": "Electronics",
+    "description": "55-inch 4K Ultra HD smart TV with HDR support.",
+    "id": 3,
+    "imageUrl": "https://example.com/images/4k-tv.jpg",
+    "name": "4K Ultra HD TV",
+    "price": 499.99
+  },
+  {
+    "category": "Accessories",
+    "description": "Slim protective case for iPhone 13.",
+    "id": 4,
+    "imageUrl": "https://example.com/images/smartphone-case.jpg",
+    "name": "Smartphone Case",
+    "price": 15.99
+  },
+  {
+    "category": "Computers",
+    "description": "Mechanical keyboard with RGB lighting and programmable keys.",
+    "id": 5,
+    "imageUrl": "https://example.com/images/gaming-keyboard.jpg",
+    "name": "Gaming Keyboard",
+    "price": 89.99
+  },
+  {
+    "category": "Wearables",
+    "description": "Water-resistant fitness tracker with heart rate monitor.",
+    "id": 6,
+    "imageUrl": "https://example.com/images/fitness-tracker.jpg",
+    "name": "Fitness Tracker",
+    "price": 49.99
+  },
+  {
+    "category": "Electronics",
+    "description": "10000mAh portable power bank with dual USB output.",
+    "id": 7,
+    "imageUrl": "https://example.com/images/portable-charger.jpg",
+    "name": "Portable Charger",
+    "price": 29.99
+  },
+  {
+    "category": "Furniture",
+    "description": "Adjustable laptop stand for better ergonomics.",
+    "id": 8,
+    "imageUrl": "https://example.com/images/laptop-stand.jpg",
+    "name": "Laptop Stand",
+    "price": 39.99
+  },
+  {
+    "category": "Electronics",
+    "description": "True wireless earbuds with built-in microphone and touch controls.",
+    "id": 9,
+    "imageUrl": "https://example.com/images/wireless-earbuds.jpg",
+    "name": "Wireless Earbuds",
+    "price": 99.99
+  },
+  {
+    "category": "Computers",
+    "description": "Multi-port USB-C hub with HDMI and Ethernet.",
+    "id": 10,
+    "imageUrl": "https://example.com/images/usb-c-hub.jpg",
+    "name": "USB-C Hub",
+    "price": 45.99
+  },
+  {
+    "category": "Home Appliances",
+    "description": "Programmable coffee maker with built-in grinder.",
+    "id": 11,
+    "imageUrl": "https://example.com/images/coffee-maker.jpg",
+    "name": "Coffee Maker",
+    "price": 89.99
+  },
+  {
+    "category": "Home Appliances",
+    "description": "Fast boiling electric kettle with temperature control.",
+    "id": 12,
+    "imageUrl": "https://example.com/images/electric-kettle.jpg",
+    "name": "Electric Kettle",
+    "price": 39.99
+  },
+  {
+    "category": "Home Appliances",
+    "description": "Healthy air fryer with multiple cooking presets.",
+    "id": 13,
+    "imageUrl": "https://example.com/images/air-fryer.jpg",
+    "name": "Air Fryer",
+    "price": 119.99
+  },
+  {
+    "category": "Electronics",
+    "description": "Portable Bluetooth speaker with 360-degree sound.",
+    "id": 14,
+    "imageUrl": "https://example.com/images/bluetooth-speaker.jpg",
+    "name": "Bluetooth Speaker",
+    "price": 59.99
+  },
+  {
+    "category": "Wearables",
+    "description": "Feature-rich smartwatch with fitness tracking and notifications.",
+    "id": 15,
+    "imageUrl": "https://example.com/images/smartwatch.jpg",
+    "name": "Smartwatch",
+    "price": 199.99
+  },
+  {
+    "category": "Electronics",
+    "description": "Compact digital camera with 20MP resolution and 4K video.",
+    "id": 16,
+    "imageUrl": "https://example.com/images/digital-camera.jpg",
+    "name": "Digital Camera",
+    "price": 599.99
+  },
+  {
+    "category": "Accessories",
+    "description": "Durable backpack with multiple compartments for travel.",
+    "id": 17,
+    "imageUrl": "https://example.com/images/backpack.jpg",
+    "name": "Backpack",
+    "price": 49.99
+  },
+  {
+    "category": "Electronics",
+    "description": "Fast wireless charging pad for smartphones.",
+    "id": 18,
+    "imageUrl": "https://example.com/images/wireless-charger.jpg",
+    "name": "Wireless Charger",
+    "price": 29.99
+  },
+  {
+    "category": "Electronics",
+    "description": "Waterproof action camera with 4K recording.",
+    "id": 19,
+    "imageUrl": "https://example.com/images/action-camera.jpg",
+    "name": "Action Camera",
+    "price": 249.99
+  },
+  {
+    "category": "Fitness",
+    "description": "Non-slip yoga mat for home workouts.",
+    "id": 20,
+    "imageUrl": "https://example.com/images/yoga-mat.jpg",
+    "name": "Yoga Mat",
+    "price": 29.99
+  }
+]
